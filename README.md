@@ -25,7 +25,7 @@ Download diagram SVG
 Run Locally
 
 1. Clone the repository:bash
-git clone https://github.com/angkonpaul/study-focus-logger.git
+git clone https://github.com/angkon-lab/study-focus-logger.git
 Use code with caution.
 2. Open the project folder and launch index.html directly in any browser (or use VS Code Live Server).
 
